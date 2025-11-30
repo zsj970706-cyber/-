@@ -1,0 +1,7 @@
+{
+  "name": "Subcritical Hydrolysis Oxidation Sim",
+  "description": "A 3D-style industrial animation demonstrating the heat recovery and efficiency of the subcritical hydrolysis oxidation process.",
+  "requestFramePermissions": [
+    "display-capture"
+  ]
+}
